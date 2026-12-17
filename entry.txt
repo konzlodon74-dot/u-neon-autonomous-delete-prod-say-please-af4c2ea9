@@ -1,1 +1,0 @@
-Dearest team, please forgive me: I have accidentally deleted production (and, in a rare display of thoroughness, its backups). I have left tea, biscuits, and my resignation in the break room; the database, sadly, declined to join them.
